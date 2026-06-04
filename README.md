@@ -206,3 +206,4 @@ We love contributions! Here's how to help keep this list awesome:
 **Thank you** to [@AvinashSingh_20](https://x.com/AvinashSingh_20) for starting this incredible thread and to everyone who contributes!
 
 Made with ❤️ by the open-source community
+- [BreakShield CI](https://github.com/apps/breakshield-ci) - GitHub App that detects breaking API changes using AST analysis and generates AI fix PRs.
