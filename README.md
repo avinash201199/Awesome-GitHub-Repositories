@@ -185,6 +185,7 @@ You're very welcome! Just follow the simple steps at the bottom.
 | [Power-Maverick/awesome-power-platform](https://github.com/Power-Maverick/awesome-power-platform) | Curated list of Power Platform resources | 800+ |
 | [ServiceNowDevProgram/code-snippets](https://github.com/ServiceNowDevProgram/code-snippets) | Code snippets for ServiceNow development | 500+ |
 | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | Official pytest testing framework for Python | 12k+ |
+| [ardu01/gin-tonic-america](https://github.com/ardu01/gin-tonic-america) | Free, open-source Windows launcher tuned for 12 GB graphics cards | 0 |
 | [avinash201199/Awesome-GitHub-Repositories](https://github.com/avinash201199/Awesome-GitHub-Repositories) | This repository - continuously updated curated list | ⭐ |
 
 *(Star counts are approximate as of Dec 2025)*
