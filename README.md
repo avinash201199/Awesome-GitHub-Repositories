@@ -104,6 +104,7 @@ You're very welcome! Just follow the simple steps at the bottom.
 | [julionc/awesome-shopify](https://github.com/julionc/awesome-shopify) | Curated list of Shopify resources for developers | 1k+ |
 | [alan2207/awesome-codebases](https://github.com/alan2207/awesome-codebases) | Collection of well-structured open source codebases | 3k+ |
 | [Automations-Project/n8n-youtube-channel-advanced-rss-feeds-generator](https://github.com/Automations-Project/n8n-youtube-channel-advanced-rss-feeds-generator) | N8N workflow for YouTube automation | 100+ |
+| [theworker02/HarWeigh](https://github.com/theworker02/HarWeigh) | Compare HAR captures to locate changes in request volume, latency and overlap | 0 |
 
 ### Backend Development
 | Repository | Description | Stars* |
@@ -113,6 +114,8 @@ You're very welcome! Just follow the simple steps at the bottom.
 | [anjitagargi/JavaSpringBoot_Interview_Questions](https://github.com/anjitagargi/JavaSpringBoot_Interview_Questions) | Spring Boot interview questions and answers | 2k+ |
 | [learning-zone/sql-basics](https://github.com/learning-zone/sql-basics) | SQL basics and interview questions | 3k+ |
 | [danhuss/awesome-sql](https://github.com/danhuss/awesome-sql) | Curated list of SQL tools and resources | 2.5k+ |
+| [theworker02/CachePrism](https://github.com/theworker02/CachePrism) | Replay cache access traces to size an LRU cache and compare eviction policies | 0 |
+| [theworker02/SpanResidue](https://github.com/theworker02/SpanResidue) | Calculate exclusive span time and overlap in concurrent traces | 0 |
 
 ### Mobile Development
 | Repository | Description | Stars* |
@@ -134,6 +137,8 @@ You're very welcome! Just follow the simple steps at the bottom.
 | [donnemartin/awesome-aws](https://github.com/donnemartin/awesome-aws) | Curated list of AWS libraries, tools, and resources | 12k+ |
 | [terraform-aws-modules](https://github.com/terraform-aws-modules) | Collection of Terraform AWS modules | 8k+ |
 | [wsargent/docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet) | The ultimate Docker cheat sheet | 25k+ |
+| [theworker02/WindowSeam](https://github.com/theworker02/WindowSeam) | Measure availability across overlapping outages and find the worst rolling window | 0 |
+| [theworker02/BlockMemo](https://github.com/theworker02/BlockMemo) | Estimate how much backup data can be reused after bytes shift within a file | 0 |
 
 ### Cybersecurity
 | Repository | Description | Stars* |
@@ -145,6 +150,8 @@ You're very welcome! Just follow the simple steps at the bottom.
 | [abhinavkakku/Ethical-Hacking-Tutorials](https://github.com/abhinavkakku/Ethical-Hacking-Tutorials) | Complete ethical hacking tutorial collection | 2k+ |
 | [LetsDefend/Free-Cybersecurity-Resources](https://github.com/LetsDefend/Free-Cybersecurity-Resources) | Collection of free cybersecurity learning resources | 3k+ |
 | [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | Resources for ethical hacking and penetration testing | 18k+ |
+| [theworker02/BOMStrata](https://github.com/theworker02/BOMStrata) | Compare CycloneDX inventories and trace which dependencies a component change affects | 0 |
+| [theworker02/FindingTide](https://github.com/theworker02/FindingTide) | Compare SARIF scans to identify new findings and severity changes | 0 |
 
 ### Blockchain & Web3
 | Repository | Description | Stars* |
@@ -169,6 +176,8 @@ You're very welcome! Just follow the simple steps at the bottom.
 | [iam-veeramalla/python-for-devops](https://github.com/iam-veeramalla/python-for-devops) | Python concepts every DevOps engineer needs | 12k+ |
 | [avinash201199/Awesome-DSA-Resource](https://github.com/avinash201199/Awesome-DSA-Resource) | Comprehensive DSA (Data Structures & Algorithms) resources | 2k+ |
 | [ARC-Lab-UF/sv-tutorial](https://github.com/ARC-Lab-UF/sv-tutorial) | SystemVerilog tutorial for hardware design | 400+ |
+| [theworker02/OpenRage](https://github.com/theworker02/OpenRage) | Study open-world streaming, animation and camera collision using synthetic scenes | 0 |
+| [theworker02/WheelWitness](https://github.com/theworker02/WheelWitness) | Compare Python wheels and check RECORD entries and filename collisions without installing them | 0 |
 
 ### Open Source Tools
 | Repository | Description | Stars* |
@@ -186,6 +195,7 @@ You're very welcome! Just follow the simple steps at the bottom.
 | [ServiceNowDevProgram/code-snippets](https://github.com/ServiceNowDevProgram/code-snippets) | Code snippets for ServiceNow development | 500+ |
 | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | Official pytest testing framework for Python | 12k+ |
 | [avinash201199/Awesome-GitHub-Repositories](https://github.com/avinash201199/Awesome-GitHub-Repositories) | This repository - continuously updated curated list | ⭐ |
+| [theworker02/useful-kit](https://github.com/theworker02/useful-kit) | Run a collection of browser utilities from a static site | 0 |
 
 *(Star counts are approximate as of Dec 2025)*
 
